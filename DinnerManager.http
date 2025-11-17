@@ -1,0 +1,6 @@
+@DinnerManager_HostAddress = http://localhost:5223
+
+GET {{DinnerManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
