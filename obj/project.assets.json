@@ -88,11 +88,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\yannick.mueller\\Documents\\UeK\\223-project\\UeK-M223-Project\\DinnerManager\\DinnerManager.csproj",
+      "projectUniqueName": "C:\\Users\\yannick.mueller\\Documents\\UeK\\223-project\\UeK-M223-Project\\DinnerManager.csproj",
       "projectName": "DinnerManager",
-      "projectPath": "C:\\Users\\yannick.mueller\\Documents\\UeK\\223-project\\UeK-M223-Project\\DinnerManager\\DinnerManager.csproj",
+      "projectPath": "C:\\Users\\yannick.mueller\\Documents\\UeK\\223-project\\UeK-M223-Project\\DinnerManager.csproj",
       "packagesPath": "C:\\Users\\yannick.mueller\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\yannick.mueller\\Documents\\UeK\\223-project\\UeK-M223-Project\\DinnerManager\\obj\\",
+      "outputPath": "C:\\Users\\yannick.mueller\\Documents\\UeK\\223-project\\UeK-M223-Project\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\yannick.mueller\\AppData\\Roaming\\NuGet\\NuGet.Config",
